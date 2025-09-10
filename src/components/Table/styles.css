@@ -1,0 +1,23 @@
+#table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.tableHeader {
+  color: var(--primary-color);
+}
+
+.tableLine, .tableHeader {
+  border: 0px solid var(--table-color);
+  text-align: left;
+  padding: 8px;
+}
+
+.tableRow:nth-child(even) {
+  background-color: var(--table-color);
+}
+
+.tableHeaderRow:nth-child(odd) {
+  background-color: var(--table-color);
+}
+

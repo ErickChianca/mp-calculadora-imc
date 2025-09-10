@@ -1,0 +1,27 @@
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formDiv {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  width: 400px;
+}
+
+.input {
+  border: 1px solid var(--primary-color);
+  border-radius: 4px;
+  height: 40px;
+  padding-left: 18px;
+}
+
+#calculateBtn {
+  background-color: var(--primary-color);
+  color: white;
+  border: 0;
+  border-radius: 4px;
+  height: 40px;
+}
